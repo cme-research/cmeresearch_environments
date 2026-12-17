@@ -1,3 +1,6 @@
+# Copyright 2026 CME Research
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Every bundled environment must be a valid, installed Nav2 / slam_toolbox map."""
 
 import pathlib
