@@ -47,7 +47,7 @@ To use these maps with the ROS navigation stack. Posegraph and map.data is creat
 
 ## License
 
-This package is licensed under the GNU General Public License v3.0 (GPLv3).
+This package is licensed under the GNU General Public License v3.0 only (GPL-3.0-only).
 
 
 ## Contact
